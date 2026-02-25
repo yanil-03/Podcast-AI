@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+google-generativeai
+gtts
+python-multipart
+google-genai
+sse-starlette
+edge-tts
+pydub
+librosa
+numpy
+soundfile

@@ -1,0 +1,21 @@
+[project]
+name = "ai-podcast-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "edge-tts>=7.2.7",
+    "fastapi>=0.133.0",
+    "google-genai>=1.64.0",
+    "google-generativeai>=0.8.6",
+    "gtts>=2.5.4",
+    "librosa>=0.11.0",
+    "numpy>=2.4.2",
+    "openai>=2.24.0",
+    "pydub>=0.25.1",
+    "python-multipart>=0.0.22",
+    "soundfile>=0.13.1",
+    "sse-starlette>=3.2.0",
+    "uvicorn>=0.41.0",
+]
